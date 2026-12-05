@@ -39,3 +39,9 @@ adclick.g.doubleclick.net
 clicktrack.pubmatic.com
 ams1-ib.adnxs.com
 pool.admedo.com
+
+s2.youtube.com
+youtube.112.2o7.net
+ehg-youtube.hitbox.com
+yt3.ggpht.com
+tpc.googlesyndication.com
